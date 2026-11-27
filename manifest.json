@@ -1,0 +1,20 @@
+{
+  "name": "BrainUp — Quiz éducatif",
+  "short_name": "BrainUp",
+  "description": "Réveille ton cerveau, relève le défi !",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#6C4CF1",
+  "icons": [
+    {
+      "src": "./assets/icons/brainup.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
